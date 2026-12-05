@@ -4,13 +4,6 @@ A structured repository dedicated to mastering Data Structures, Algorithms, and 
 
 ---
 
-### Company-Specific Focus
-
-*   **TCS Preparation:** Targeted practice focusing on TCS NQT PYQs and advanced CSAC evaluation tracks.
-*   **EPAM:** Focused algorithmic workflows and coding basics tailored to EPAM's technical hiring standards.
-
----
-
 ### Platform Log
 
 This repository archives daily practice solutions and problem breakdowns across major competitive coding platforms:
